@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ground Systems — OrbitX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../src/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand-logo" aria-label="OrbitX Home">
+        <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M20 4C11.163 4 4 11.163 4 20s7.163 16 16 16c7.4 0 13.62-5.02 15.45-11.84" stroke="#0B0B0D" stroke-width="2.6" stroke-linecap="round"/>
+          <path d="M20 10c-5.523 0-10 4.477-10 10s4.477 10 10 10c4.4 0 8.13-2.84 9.47-6.78" stroke="#0B0B0D" stroke-width="2.4" stroke-linecap="round"/>
+          <circle cx="20" cy="20" r="3.6" fill="#0B0B0D"/>
+          <circle cx="33" cy="11" r="2.2" fill="#0B0B0D"/>
+        </svg>
+        <span>ORBITX</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="../index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="satellite-solutions.html">Satellites</a>
+        <a href="space-missions.html">Missions</a>
+        <a href="ground-systems.html" class="active">Ground Systems</a>
+        <a href="applications.html">Applications</a>
+        <a href="research-innovation.html">R&amp;D</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <span class="eyebrow">Ground Systems</span>
+        <h1 class="page-hero-title">Tracking &amp; Telemetry</h1>
+        <p class="section-subtitle">
+          Fourteen globally distributed ground stations delivering high-availability TT&amp;C, automated pass scheduling, and low-latency payload downlinks.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-dark">
+      <div class="container">
+        <div class="cards-grid-2">
+          <div class="ground-card reveal">
+            <h4>Multi-Band Parabolic Dishes</h4>
+            <p>Full-motion 9m and 13m S/X/Ka-band antennas positioned from Svalbard to Patagonia for polar and equatorial coverage.</p>
+          </div>
+          <div class="ground-card reveal">
+            <h4>Optical Ground Terminals</h4>
+            <p>Adaptive-optics telescope receivers supporting 100 Gbps free-space laser downlinks with cloud-diversity routing.</p>
+          </div>
+          <div class="ground-card reveal">
+            <h4>Automated Mission Control</h4>
+            <p>Unified flight dynamics engine automating orbit determination, maneuver planning, and conjunction alerts.</p>
+          </div>
+          <div class="ground-card reveal">
+            <h4>Ground-Station-as-a-Service</h4>
+            <p>API-driven pass booking allowing third-party satellite operators to tap into OrbitX's global antenna network.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top: 0;">
+        <span>&copy; 2026 OrbitX Space Technology &amp; Satellite Solutions.</span>
+        <a href="contact.html" style="text-decoration: underline;">Schedule Ground Pass Demo &rarr;</a>
+      </div>
+    </div>
+  </footer>
+  <script src="../src/js/main.js"></script>
+</body>
+</html>

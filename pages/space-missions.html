@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Space Missions — OrbitX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../src/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand-logo" aria-label="OrbitX Home">
+        <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M20 4C11.163 4 4 11.163 4 20s7.163 16 16 16c7.4 0 13.62-5.02 15.45-11.84" stroke="#0B0B0D" stroke-width="2.6" stroke-linecap="round"/>
+          <path d="M20 10c-5.523 0-10 4.477-10 10s4.477 10 10 10c4.4 0 8.13-2.84 9.47-6.78" stroke="#0B0B0D" stroke-width="2.4" stroke-linecap="round"/>
+          <circle cx="20" cy="20" r="3.6" fill="#0B0B0D"/>
+          <circle cx="33" cy="11" r="2.2" fill="#0B0B0D"/>
+        </svg>
+        <span>ORBITX</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="../index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="satellite-solutions.html">Satellites</a>
+        <a href="space-missions.html" class="active">Missions</a>
+        <a href="ground-systems.html">Ground Systems</a>
+        <a href="applications.html">Applications</a>
+        <a href="research-innovation.html">R&amp;D</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <span class="eyebrow">Space Missions</span>
+        <h1 class="page-hero-title">Mission Manifest</h1>
+        <p class="section-subtitle">
+          Explore OrbitX's completed orbital deployments and upcoming constellation and cislunar relay launches.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-tabs" role="tablist" aria-label="Filter missions">
+          <button class="filter-tab active" type="button" data-mission-filter="all">All Missions</button>
+          <button class="filter-tab" type="button" data-mission-filter="completed">Completed</button>
+          <button class="filter-tab" type="button" data-mission-filter="upcoming">Upcoming</button>
+        </div>
+
+        <div class="cards-grid-3">
+          <article class="ink-card reveal" data-mission-status="completed">
+            <div>
+              <span class="mission-badge completed">Completed &bull; 2024</span>
+              <h3>OX-Sentinel 1</h3>
+              <p>Sun-synchronous SAR + optical Earth observation satellite monitoring maritime corridors and glacial melt.</p>
+            </div>
+            <div class="card-meta"><span>SSO 540 km</span><span>Operational</span></div>
+          </article>
+
+          <article class="ink-card reveal" data-mission-status="completed">
+            <div>
+              <span class="mission-badge completed">Completed &bull; 2025</span>
+              <h3>Helios-Link GEO</h3>
+              <p>High-throughput Ka-band geostationary relay delivering 100 Gbps enterprise and emergency connectivity.</p>
+            </div>
+            <div class="card-meta"><span>GEO 35,786 km</span><span>Operational</span></div>
+          </article>
+
+          <article class="ink-card reveal" data-mission-status="completed">
+            <div>
+              <span class="mission-badge completed">Completed &bull; 2026</span>
+              <h3>Atmos-Spec 2</h3>
+              <p>Hyperspectral remote sensing craft tracking methane emissions and regional drought indices.</p>
+            </div>
+            <div class="card-meta"><span>LEO 610 km</span><span>Operational</span></div>
+          </article>
+
+          <article class="ink-card reveal" data-mission-status="upcoming">
+            <div>
+              <span class="mission-badge upcoming">Upcoming &bull; Q3 2027</span>
+              <h3>Aurora-PNT 04</h3>
+              <p>Next-generation MEO navigation payload with optical cross-links for sub-decimeter autonomous guidance.</p>
+            </div>
+            <div class="card-meta"><span>MEO 20,200 km</span><span>Integration</span></div>
+          </article>
+
+          <article class="ink-card reveal" data-mission-status="upcoming">
+            <div>
+              <span class="mission-badge upcoming">Upcoming &bull; Q1 2028</span>
+              <h3>Lunar-Relay Alpha</h3>
+              <p>Cislunar communications orbiter providing continuous X-band and optical data relay for lunar south pole missions.</p>
+            </div>
+            <div class="card-meta"><span>Cislunar</span><span>CDR Complete</span></div>
+          </article>
+
+          <article class="ink-card reveal" data-mission-status="upcoming">
+            <div>
+              <span class="mission-badge upcoming">Upcoming &bull; Q4 2028</span>
+              <h3>Constellation Mesh-12</h3>
+              <p>Twelve-satellite rideshare deployment expanding OrbitX's real-time optical LEO communications ring.</p>
+            </div>
+            <div class="card-meta"><span>LEO 520 km</span><span>Manifested</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top: 0;">
+        <span>&copy; 2026 OrbitX Space Technology &amp; Satellite Solutions.</span>
+        <a href="contact.html" style="text-decoration: underline;">Book Rideshare Capacity &rarr;</a>
+      </div>
+    </div>
+  </footer>
+  <script src="../src/js/main.js"></script>
+</body>
+</html>
