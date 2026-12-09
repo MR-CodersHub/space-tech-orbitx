@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Article — OrbitX Engineering Blog</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../src/css/style.css" />
+</head>
+<body>
+  <div id="site-navbar"></div>
+
+  <main>
+    <!-- Section 1 & 2: Dynamic Article + Sidebar -->
+    <section class="section">
+      <div class="container">
+        <div class="article-layout">
+          <div id="dynamic-blog-article"></div>
+          <aside id="dynamic-blog-sidebar"></aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: OrbitX Capabilities Strip -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header-stack" style="margin-bottom: 28px;">
+          <span class="eyebrow">Explore Platforms</span>
+          <h2 class="section-title">From Research To Flight Hardware</h2>
+        </div>
+        <div class="cards-grid-3">
+          <article class="ink-card"><div><h3>OX-Com Mesh</h3><p>100 Gbps optical inter-satellite communications.</p></div><div class="card-meta"><a href="service-details.html?id=communication-satellites" style="text-decoration:underline;">Inspect Specs &rarr;</a></div></article>
+          <article class="ink-card"><div><h3>OX-Eye SAR</h3><p>All-weather sub-meter Earth observation.</p></div><div class="card-meta"><a href="service-details.html?id=earth-observation" style="text-decoration:underline;">Inspect Specs &rarr;</a></div></article>
+          <article class="ink-card"><div><h3>Ground Network</h3><p>14 global S/X/Ka &amp; optical tracking stations.</p></div><div class="card-meta"><a href="service-details.html?id=ground-tracking" style="text-decoration:underline;">Inspect Specs &rarr;</a></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Dark CTA -->
+    <section class="section section-dark">
+      <div class="container" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px;">
+        <div>
+          <span class="eyebrow">Next Step</span>
+          <h2 class="section-title" style="margin-top: 8px;">Discuss This Architecture With Our Team</h2>
+        </div>
+        <a href="contact.html" class="btn btn-light">Schedule Technical Call &rarr;</a>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="../src/js/data.js"></script>
+  <script src="../src/js/navbar.js"></script>
+  <script src="../src/js/footer.js"></script>
+  <script src="../src/js/form-validation.js"></script>
+  <script src="../src/js/blog.js"></script>
+  <script src="../src/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Engineering Blog — OrbitX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../src/css/style.css" />
+</head>
+<body>
+  <div id="site-navbar"></div>
+
+  <main>
+    <!-- Section 1: Hero -->
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <span class="eyebrow">OrbitX Journal</span>
+        <h1 class="page-hero-title">Mission Briefings</h1>
+        <p class="section-subtitle">
+          Technical deep dives on optical laser links, SAR imaging, Hall-effect propulsion, and cislunar mission engineering.
+        </p>
+      </div>
+    </section>
+
+    <!-- Section 2 & 3: Search, Filter & Dynamic Blog Grid -->
+    <section class="section">
+      <div class="container">
+        <div class="blog-controls">
+          <div class="filter-tabs" style="margin-bottom: 0;" role="tablist" aria-label="Filter articles by category">
+            <button class="filter-tab active" type="button" data-blog-category="all">All</button>
+            <button class="filter-tab" type="button" data-blog-category="engineering">Engineering</button>
+            <button class="filter-tab" type="button" data-blog-category="applications">Applications</button>
+            <button class="filter-tab" type="button" data-blog-category="missions">Missions</button>
+            <button class="filter-tab" type="button" data-blog-category="research">Research</button>
+          </div>
+
+          <div class="search-input-wrap">
+            <input id="blog-search-input" type="search" placeholder="Search articles, topics, authors..." aria-label="Search blog articles" />
+          </div>
+        </div>
+
+        <div id="blog-listing-grid" class="cards-grid-3"></div>
+        <div id="blog-empty-state" class="ink-card" style="display: none; text-align: center; padding: 40px;">
+          <h3>No Matching Briefings</h3>
+          <p style="margin-bottom: 0;">Try clearing your search query or selecting a different category.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Featured Research Topics -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header-stack" style="margin-bottom: 32px;">
+          <span class="eyebrow">Research Focus</span>
+          <h2 class="section-title">What Our Engineers Publish</h2>
+        </div>
+        <div class="cards-grid-3">
+          <article class="ink-card"><div><h3>Optical Links</h3><p>Sub-microradian pointing and atmospheric adaptive optics.</p></div></article>
+          <article class="ink-card"><div><h3>Onboard AI</h3><p>Radiation-tolerant inference for real-time SAR &amp; EO filtering.</p></div></article>
+          <article class="ink-card"><div><h3>Propulsion</h3><p>Krypton Hall-effect thrusters and active de-orbit compliance.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Editorial Submission CTA -->
+    <section class="section section-dark">
+      <div class="container" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px;">
+        <div>
+          <span class="eyebrow">Press &amp; Academic</span>
+          <h2 class="section-title" style="margin-top: 8px;">Request Whitepapers or Media Kits</h2>
+        </div>
+        <a href="contact.html" class="btn btn-light">Contact Editorial Desk &rarr;</a>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="../src/js/data.js"></script>
+  <script src="../src/js/navbar.js"></script>
+  <script src="../src/js/footer.js"></script>
+  <script src="../src/js/form-validation.js"></script>
+  <script src="../src/js/blog.js"></script>
+  <script src="../src/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pricing &amp; Plans — OrbitX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../src/css/style.css" />
+</head>
+<body>
+  <div id="site-navbar"></div>
+
+  <main>
+    <!-- Section 1: Hero -->
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <span class="eyebrow">Pricing &amp; Access Tiers</span>
+        <h1 class="page-hero-title">Mission Pricing</h1>
+        <p class="section-subtitle">
+          Start with a free orbital data sandbox, scale with monthly constellation tasking, or commission dedicated spacecraft buses.
+        </p>
+      </div>
+    </section>
+
+    <!-- Section 2: Core Plans (Free / Trial / Paid / Enterprise) -->
+    <section class="section">
+      <div class="container">
+        <div class="cards-grid-3">
+          <article class="ink-card reveal">
+            <div>
+              <span class="mission-badge upcoming">Free Sandbox</span>
+              <div style="font-family: var(--font-display); font-size: 2.6rem; margin: 14px 0 4px;">$0 <span style="font-family: var(--font-mono); font-size: 0.8rem; font-weight: 400;">/forever</span></div>
+              <p>Ideal for researchers and developers testing OrbitX STAC imagery APIs and telemetry simulators.</p>
+              <ul class="capability-list" style="grid-template-columns: 1fr; margin: 18px 0;">
+                <li>&#9670; 100 km²/mo Archive EO</li>
+                <li>&#9670; 14-Day Ground Pass Trial</li>
+                <li>&#9670; REST &amp; GraphQL Sandbox</li>
+              </ul>
+            </div>
+            <a href="contact.html" class="btn btn-outline">Start Free Sandbox</a>
+          </article>
+
+          <article class="ink-card pricing-featured reveal">
+            <div>
+              <span class="mission-badge completed" style="border-color: #ffffff;">Most Popular &bull; 14-Day Trial</span>
+              <div style="font-family: var(--font-display); font-size: 2.6rem; margin: 14px 0 4px;">$4,200 <span style="font-family: var(--font-mono); font-size: 0.8rem; font-weight: 400;">/month</span></div>
+              <p>For commercial operators requiring priority SAR/optical tasking, hyperspectral cubes, and ground passes.</p>
+              <ul class="capability-list" style="grid-template-columns: 1fr; margin: 18px 0;">
+                <li>&#9670; &lt;2 Hr Priority Tasking</li>
+                <li>&#9670; 100 Monthly Ground Passes</li>
+                <li>&#9670; 99.98% Telemetry SLA</li>
+              </ul>
+            </div>
+            <a href="contact.html" class="btn btn-light">Start 14-Day Trial &rarr;</a>
+          </article>
+
+          <article class="ink-card reveal">
+            <div>
+              <span class="mission-badge upcoming">Dedicated Spacecraft</span>
+              <div style="font-family: var(--font-display); font-size: 2.6rem; margin: 14px 0 4px;">Custom <span style="font-family: var(--font-mono); font-size: 0.8rem; font-weight: 400;">/mission</span></div>
+              <p>Turnkey sovereign satellites, hosted payloads, and dedicated multi-plane optical mesh constellations.</p>
+              <ul class="capability-list" style="grid-template-columns: 1fr; margin: 18px 0;">
+                <li>&#9670; Dedicated OX-100 / OX-500 Bus</li>
+                <li>&#9670; Sovereign Key Encryption</li>
+                <li>&#9670; 24/7 Dedicated NOC Team</li>
+              </ul>
+            </div>
+            <a href="contact.html" class="btn btn-primary">Request Mission Quote</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Plan Highlights -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header-stack" style="margin-bottom: 32px;">
+          <span class="eyebrow">Included Guarantees</span>
+          <h2 class="section-title">Every Plan Includes</h2>
+        </div>
+        <div class="cards-grid-4">
+          <article class="ink-card"><div><h3>Zero Egress Fees</h3><p>Download Cloud-Optimized GeoTIFFs directly to AWS or GCP with no hidden bandwidth surcharges.</p></div></article>
+          <article class="ink-card"><div><h3>AES-256 Security</h3><p>Hardware-enforced encryption from spacecraft bus to your cloud VPC.</p></div></article>
+          <article class="ink-card"><div><h3>STAC Compliant</h3><p>Standardized SpatioTemporal Asset Catalog metadata out of the box.</p></div></article>
+          <article class="ink-card"><div><h3>24/7 NOC Support</h3><p>Direct Slack and mission-desk escalation with flight dynamics engineers.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Service-Specific Pricing Links -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header-stack" style="margin-bottom: 24px;">
+          <span class="eyebrow">Granular Breakdown</span>
+          <h2 class="section-title">Inspect Platform-Specific Tiers</h2>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+          <a href="service-details.html?id=communication-satellites" class="btn btn-outline">Communication Satellites</a>
+          <a href="service-details.html?id=navigation-satellites" class="btn btn-outline">Navigation Satellites</a>
+          <a href="service-details.html?id=earth-observation" class="btn btn-outline">Earth Observation</a>
+          <a href="service-details.html?id=remote-sensing" class="btn btn-outline">Remote Sensing</a>
+          <a href="service-details.html?id=ground-tracking" class="btn btn-outline">Ground Station Network</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Billing FAQ Banner -->
+    <section class="section section-dark">
+      <div class="container" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px;">
+        <div>
+          <span class="eyebrow">Academic &amp; Climate Grants</span>
+          <h2 class="section-title" style="margin-top: 8px;">60% Discount For Verified Research Institutes</h2>
+        </div>
+        <a href="contact.html" class="btn btn-light">Apply For Research Grant &rarr;</a>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="../src/js/navbar.js"></script>
+  <script src="../src/js/footer.js"></script>
+  <script src="../src/js/form-validation.js"></script>
+  <script src="../src/js/main.js"></script>
+</body>
+</html>

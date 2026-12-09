@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services Directory — OrbitX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../src/css/style.css" />
+</head>
+<body>
+  <div id="site-navbar"></div>
+
+  <main>
+    <!-- Section 1: Hero -->
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <span class="eyebrow">Services Directory</span>
+        <h1 class="page-hero-title">Orbital &amp; Ground Services</h1>
+        <p class="section-subtitle">
+          Select any OrbitX platform below to inspect technical specifications, deployment tiers, and service-level FAQs.
+        </p>
+      </div>
+    </section>
+
+    <!-- Section 2: Services Grid (Dynamic Links to service-details.html?id=...) -->
+    <section class="section">
+      <div class="container">
+        <div class="cards-grid-3">
+          <article class="ink-card hover-invert reveal">
+            <div>
+              <span class="mission-badge upcoming">Connectivity</span>
+              <h3>Communication Satellites</h3>
+              <p>Software-defined Ka/Ku-band and 100 Gbps optical mesh satellites for global broadband and maritime backhaul.</p>
+            </div>
+            <div class="card-meta">
+              <span>LEO / GEO</span>
+              <a href="service-details.html?id=communication-satellites" style="text-decoration: underline; font-weight: 700;">View Details &rarr;</a>
+            </div>
+          </article>
+
+          <article class="ink-card hover-invert reveal">
+            <div>
+              <span class="mission-badge upcoming">PNT &amp; Timing</span>
+              <h3>Navigation Satellites</h3>
+              <p>Atomic-clock synchronized L-band PNT augmentation delivering sub-10 cm positioning for autonomous fleets.</p>
+            </div>
+            <div class="card-meta">
+              <span>MEO / LEO-PNT</span>
+              <a href="service-details.html?id=navigation-satellites" style="text-decoration: underline; font-weight: 700;">View Details &rarr;</a>
+            </div>
+          </article>
+
+          <article class="ink-card hover-invert reveal">
+            <div>
+              <span class="mission-badge upcoming">Imagery &amp; SAR</span>
+              <h3>Earth Observation</h3>
+              <p>Sub-meter 0.35m optical and all-weather X-band Synthetic Aperture Radar imaging with rapid tasking.</p>
+            </div>
+            <div class="card-meta">
+              <span>SSO 540 km</span>
+              <a href="service-details.html?id=earth-observation" style="text-decoration: underline; font-weight: 700;">View Details &rarr;</a>
+            </div>
+          </article>
+
+          <article class="ink-card hover-invert reveal">
+            <div>
+              <span class="mission-badge upcoming">Spectral Science</span>
+              <h3>Remote Sensing</h3>
+              <p>240-band hyperspectral and thermal infrared analytics for agriculture, methane detection, and forestry.</p>
+            </div>
+            <div class="card-meta">
+              <span>400–2500 nm</span>
+              <a href="service-details.html?id=remote-sensing" style="text-decoration: underline; font-weight: 700;">View Details &rarr;</a>
+            </div>
+          </article>
+
+          <article class="ink-card hover-invert reveal">
+            <div>
+              <span class="mission-badge upcoming">Ground Network</span>
+              <h3>Ground Station Network</h3>
+              <p>On-demand S/X/Ka-band and optical ground station passes across 14 global latitudes via unified API.</p>
+            </div>
+            <div class="card-meta">
+              <span>99.98% Uptime</span>
+              <a href="service-details.html?id=ground-tracking" style="text-decoration: underline; font-weight: 700;">View Details &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Integration Process -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header-stack" style="margin-bottom: 36px;">
+          <span class="eyebrow">Mission Workflow</span>
+          <h2 class="section-title">How We Deploy Your Payload</h2>
+        </div>
+        <div class="cards-grid-4">
+          <article class="ink-card"><div><h3>01. Feasibility</h3><p>Orbital mechanics, link-budget modeling, and power/mass envelope allocation.</p></div></article>
+          <article class="ink-card"><div><h3>02. Integration</h3><p>Bus assembly, cleanroom payload mating, and TVAC environmental qualification.</p></div></article>
+          <article class="ink-card"><div><h3>03. Launch</h3><p>Dispenser integration, rideshare manifest, and LEOP commissioning.</p></div></article>
+          <article class="ink-card"><div><h3>04. Operations</h3><p>24/7 automated TT&amp;C, collision avoidance, and cloud data delivery.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Cross-links -->
+    <section class="section">
+      <div class="container">
+        <div class="ink-card" style="padding: 36px; flex-direction: row; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 20px;">
+          <div>
+            <span class="eyebrow">Transparent Plans</span>
+            <h2 class="section-title" style="margin-top: 8px;">Compare Pricing &amp; Sandbox Access</h2>
+          </div>
+          <a href="pricing.html" class="btn btn-primary">View Pricing Plans &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Support Strip -->
+    <section class="section section-dark">
+      <div class="container" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px;">
+        <div>
+          <span class="eyebrow">Custom Engineering</span>
+          <h2 class="section-title" style="margin-top: 8px;">Need a Tailored Spacecraft Bus?</h2>
+        </div>
+        <a href="contact.html" class="btn btn-light">Request Technical Brief &rarr;</a>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="../src/js/navbar.js"></script>
+  <script src="../src/js/footer.js"></script>
+  <script src="../src/js/form-validation.js"></script>
+  <script src="../src/js/main.js"></script>
+</body>
+</html>

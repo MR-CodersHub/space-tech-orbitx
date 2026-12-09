@@ -7,63 +7,44 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="../src/css/style.css" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav-inner">
-      <a href="../index.html" class="brand-logo" aria-label="OrbitX Home">
-        <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <path d="M20 4C11.163 4 4 11.163 4 20s7.163 16 16 16c7.4 0 13.62-5.02 15.45-11.84" stroke="#0B0B0D" stroke-width="2.6" stroke-linecap="round"/>
-          <path d="M20 10c-5.523 0-10 4.477-10 10s4.477 10 10 10c4.4 0 8.13-2.84 9.47-6.78" stroke="#0B0B0D" stroke-width="2.4" stroke-linecap="round"/>
-          <circle cx="20" cy="20" r="3.6" fill="#0B0B0D"/>
-          <circle cx="33" cy="11" r="2.2" fill="#0B0B0D"/>
-        </svg>
-        <span>ORBITX</span>
-      </a>
-      <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-      <nav class="nav-links" aria-label="Primary Navigation">
-        <a href="../index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="satellite-solutions.html">Satellites</a>
-        <a href="space-missions.html">Missions</a>
-        <a href="ground-systems.html">Ground Systems</a>
-        <a href="applications.html">Applications</a>
-        <a href="research-innovation.html">R&amp;D</a>
-        <a href="contact.html" class="active">Contact</a>
-      </nav>
-    </div>
-  </header>
+  <div id="site-navbar"></div>
 
   <main>
+    <!-- Section 1: Hero -->
     <section class="page-hero">
       <div class="container page-hero-inner">
         <span class="eyebrow">Contact &amp; Partnerships</span>
         <h1 class="page-hero-title">Mission Enquiries</h1>
         <p class="section-subtitle">
-          Reach our payload integration, ground-station network, and strategic partnership teams.
+          Reach our payload integration, ground-station network, and strategic partnership desks.
         </p>
       </div>
     </section>
 
+    <!-- Section 2: Validated Contact Form & Direct Info -->
     <section class="section">
       <div class="container">
         <div class="about-grid" style="align-items: start;">
-          <form class="contact-form reveal" id="orbitx-contact-form">
+          <form class="contact-form reveal" id="orbitx-contact-form" novalidate>
             <div class="form-grid">
               <div class="form-group">
-                <label for="full-name">Full Name</label>
+                <label for="full-name">Full Name *</label>
                 <input id="full-name" name="fullName" type="text" placeholder="Dr. Elena Vance" required />
+                <span id="err-full-name" class="field-error"></span>
               </div>
               <div class="form-group">
-                <label for="org">Organization</label>
+                <label for="org">Organization *</label>
                 <input id="org" name="organization" type="text" placeholder="Aerospace / Research Institute" required />
+                <span id="err-org" class="field-error"></span>
               </div>
               <div class="form-group">
-                <label for="email">Work Email</label>
+                <label for="email">Work Email *</label>
                 <input id="email" name="email" type="email" placeholder="name@organization.org" required />
+                <span id="err-email" class="field-error"></span>
               </div>
               <div class="form-group">
                 <label for="topic">Enquiry Type</label>
@@ -75,12 +56,13 @@
                 </select>
               </div>
               <div class="form-group full">
-                <label for="message">Technical Brief / Message</label>
+                <label for="message">Technical Brief / Message *</label>
                 <textarea id="message" name="message" rows="5" placeholder="Share target orbit, payload mass, timeline, or data requirements..." required></textarea>
+                <span id="err-message" class="field-error"></span>
               </div>
             </div>
             <button type="submit" class="btn btn-primary">Transmit Enquiry &rarr;</button>
-            <p id="form-status" style="display: none; margin-top: 16px; font-family: var(--font-mono); font-size: 0.85rem; padding: 12px; border: 1.5px solid #0B0B0D; background: #EAEAE5;"></p>
+            <div id="form-status" class="form-success-banner" role="status"></div>
           </form>
 
           <div class="about-visual reveal">
@@ -92,37 +74,67 @@
               </p>
             </div>
             <div class="about-stats">
-              <div class="stat-box">
-                <div class="stat-value" style="font-size: 1.15rem;">missions@orbitx-space.io</div>
-                <div class="stat-label">Payload &amp; Launch Desk</div>
-              </div>
-              <div class="stat-box">
-                <div class="stat-value" style="font-size: 1.15rem;">noc@orbitx-space.io</div>
-                <div class="stat-label">Ground Tracking NOC</div>
-              </div>
-              <div class="stat-box">
-                <div class="stat-value" style="font-size: 1.15rem;">Bengaluru</div>
-                <div class="stat-label">Spacecraft Assembly</div>
-              </div>
-              <div class="stat-box">
-                <div class="stat-value" style="font-size: 1.15rem;">Munich &bull; Houston</div>
-                <div class="stat-label">Telemetry &amp; Partnerships</div>
-              </div>
+              <div class="stat-box"><div class="stat-value" style="font-size: 1.05rem;">missions@orbitx-space.io</div><div class="stat-label">Support &amp; Payload Email</div></div>
+              <div class="stat-box"><div class="stat-value" style="font-size: 1.05rem;">+1 (281) 555-0194</div><div class="stat-label">24/7 Mission Desk Phone</div></div>
+              <div class="stat-box"><div class="stat-value" style="font-size: 1.05rem;">Bengaluru, IN</div><div class="stat-label">Primary Cleanroom HQ</div></div>
+              <div class="stat-box"><div class="stat-value" style="font-size: 1.05rem;">Munich &bull; Houston</div><div class="stat-label">Telemetry &amp; Launch Hubs</div></div>
             </div>
           </div>
         </div>
       </div>
     </section>
+
+    <!-- Section 3: Interactive Location & Coordinates Map Card -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header-stack" style="margin-bottom: 28px;">
+          <span class="eyebrow">Facilities &amp; Coordinates</span>
+          <h2 class="section-title">OrbitX Campus &amp; Cleanroom Locations</h2>
+        </div>
+        <div class="cards-grid-3">
+          <article class="ink-card">
+            <div><h3>Bengaluru Cleanroom HQ</h3><p>Aerospace Park, Devanahalli, Bengaluru 562129 — Spacecraft Bus Assembly &amp; TVAC Testing.</p></div>
+            <div class="card-meta"><span>13.1986° N, 77.7066° E</span><span>HQ</span></div>
+          </article>
+          <article class="ink-card">
+            <div><h3>Munich Optical Lab</h3><p>Ottobrunn Space Campus, 85521 Munich — 1550 nm Laser Terminals &amp; Adaptive Optics.</p></div>
+            <div class="card-meta"><span>48.0645° N, 11.6625° E</span><span>R&amp;D</span></div>
+          </article>
+          <article class="ink-card">
+            <div><h3>Houston Flight Operations</h3><p>Clear Lake Spaceport Corridor, Houston, TX — Launch Integration &amp; North American NOC.</p></div>
+            <div class="card-meta"><span>29.5593° N, 95.0900° W</span><span>NOC</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Response SLAs -->
+    <section class="section">
+      <div class="container">
+        <div class="cards-grid-3">
+          <article class="ink-card"><div><h3>&lt; 2 Hours</h3><p>Emergency SAR disaster tasking &amp; ground-station anomaly escalation.</p></div></article>
+          <article class="ink-card"><div><h3>&lt; 24 Hours</h3><p>Commercial payload feasibility, pricing quotes, and API sandbox onboarding.</p></div></article>
+          <article class="ink-card"><div><h3>&lt; 48 Hours</h3><p>Third-party satellite TLE onboarding onto OrbitX Ground Station Network.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: FAQ Link -->
+    <section class="section section-dark">
+      <div class="container" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px;">
+        <div>
+          <span class="eyebrow">Quick Answers</span>
+          <h2 class="section-title" style="margin-top: 8px;">Check Our Global Technical FAQs</h2>
+        </div>
+        <a href="FAQ.html" class="btn btn-light">Browse FAQs &rarr;</a>
+      </div>
+    </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-bottom" style="padding-top: 0;">
-        <span>&copy; 2026 OrbitX Space Technology &amp; Satellite Solutions.</span>
-        <span>MONOCHROME AEROSPACE EDITION</span>
-      </div>
-    </div>
-  </footer>
+  <div id="site-footer"></div>
+  <script src="../src/js/navbar.js"></script>
+  <script src="../src/js/footer.js"></script>
+  <script src="../src/js/form-validation.js"></script>
   <script src="../src/js/main.js"></script>
 </body>
 </html>

@@ -1,27 +1,27 @@
 /* ==========================================================================
-   OrbitX — Main Interactive Script
+   OrbitX — Core UI Behaviors (Scroll Reveal, Parallax, Filters, Accordions)
    ========================================================================== */
 
+window.bindOrbitXAccordions = function bindOrbitXAccordions(root = document) {
+  const questions = root.querySelectorAll('.faq-question');
+  questions.forEach((btn) => {
+    if (btn.dataset.bound === 'true') return;
+    btn.dataset.bound = 'true';
+
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const answer = item ? item.querySelector('.faq-answer') : null;
+      if (!item || !answer) return;
+
+      const isOpen = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', String(isOpen));
+      answer.style.maxHeight = isOpen ? `${answer.scrollHeight + 24}px` : '0px';
+    });
+  });
+};
+
 document.addEventListener('DOMContentLoaded', () => {
-  // 1. Mobile Navigation Toggle
-  const navToggle = document.querySelector('.nav-toggle');
-  const navLinks = document.querySelector('.nav-links');
-
-  if (navToggle && navLinks) {
-    navToggle.addEventListener('click', () => {
-      const isOpen = navLinks.classList.toggle('open');
-      navToggle.setAttribute('aria-expanded', String(isOpen));
-    });
-
-    navLinks.querySelectorAll('a').forEach((link) => {
-      link.addEventListener('click', () => {
-        navLinks.classList.remove('open');
-        navToggle.setAttribute('aria-expanded', 'false');
-      });
-    });
-  }
-
-  // 2. Scroll Reveal Observer
+  // 1. Scroll Reveal Observer
   const revealItems = document.querySelectorAll('.reveal');
   if (revealItems.length > 0 && 'IntersectionObserver' in window) {
     const observer = new IntersectionObserver(
@@ -33,7 +33,7 @@ document.addEventListener('DOMContentLoaded', () => {
           }
         });
       },
-      { threshold: 0.12 }
+      { threshold: 0.1 }
     );
 
     revealItems.forEach((el) => observer.observe(el));
@@ -41,7 +41,7 @@ document.addEventListener('DOMContentLoaded', () => {
     revealItems.forEach((el) => el.classList.add('visible'));
   }
 
-  // 3. Subtle Mouse Parallax on Hero Illustrations
+  // 2. Subtle Mouse Parallax on Hero Illustrations
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const heroCanvas = document.querySelector('.hero-canvas');
   const parallaxLayers = document.querySelectorAll('[data-parallax]');
@@ -54,9 +54,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       parallaxLayers.forEach((layer) => {
         const depth = parseFloat(layer.getAttribute('data-parallax')) || 12;
-        const moveX = relX * depth;
-        const moveY = relY * depth;
-        layer.style.transform = `translate3d(${moveX}px, ${moveY}px, 0)`;
+        layer.style.transform = `translate3d(${relX * depth}px, ${relY * depth}px, 0)`;
       });
     });
 
@@ -67,7 +65,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 4. Mission Status Filter Tabs
+  // 3. Mission Status Filter Tabs
   const filterButtons = document.querySelectorAll('[data-mission-filter]');
   const missionCards = document.querySelectorAll('[data-mission-status]');
 
@@ -75,34 +73,43 @@ document.addEventListener('DOMContentLoaded', () => {
     filterButtons.forEach((btn) => {
       btn.addEventListener('click', () => {
         const filter = btn.getAttribute('data-mission-filter');
-
         filterButtons.forEach((b) => b.classList.remove('active'));
         btn.classList.add('active');
 
         missionCards.forEach((card) => {
           const status = card.getAttribute('data-mission-status');
-          if (filter === 'all' || filter === status) {
-            card.style.display = 'flex';
-          } else {
-            card.style.display = 'none';
-          }
+          card.style.display = filter === 'all' || filter === status ? 'flex' : 'none';
         });
       });
     });
   }
 
-  // 5. Contact Form Submission Handler
-  const contactForm = document.getElementById('orbitx-contact-form');
-  const formStatus = document.getElementById('form-status');
+  // 4. Bind Static FAQ Accordions
+  window.bindOrbitXAccordions(document);
 
-  if (contactForm && formStatus) {
-    contactForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const nameInput = contactForm.querySelector('#full-name');
-      const sender = nameInput && nameInput.value.trim() ? nameInput.value.trim() : 'Partner';
-      formStatus.textContent = `Transmission received, ${sender}. Our orbital systems team will respond within 24 hours.`;
-      formStatus.style.display = 'block';
-      contactForm.reset();
-    });
+  // 5. Coming Soon Countdown Timer
+  const countdownEl = document.getElementById('launch-countdown');
+  if (countdownEl) {
+    const targetDate = new Date('2027-08-15T14:00:00Z').getTime();
+    const daysEl = document.getElementById('cd-days');
+    const hoursEl = document.getElementById('cd-hours');
+    const minsEl = document.getElementById('cd-mins');
+    const secsEl = document.getElementById('cd-secs');
+
+    function updateCountdown() {
+      const diff = Math.max(0, targetDate - Date.now());
+      const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const h = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const m = Math.floor((diff / (1000 * 60)) % 60);
+      const s = Math.floor((diff / 1000) % 60);
+
+      if (daysEl) daysEl.textContent = String(d).padStart(2, '0');
+      if (hoursEl) hoursEl.textContent = String(h).padStart(2, '0');
+      if (minsEl) minsEl.textContent = String(m).padStart(2, '0');
+      if (secsEl) secsEl.textContent = String(s).padStart(2, '0');
+    }
+
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
   }
 });

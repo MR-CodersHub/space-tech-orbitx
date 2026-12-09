@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurora-PNT 04 Launch Countdown — OrbitX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../src/css/style.css" />
+</head>
+<body>
+  <div id="site-navbar"></div>
+
+  <main>
+    <!-- Section 1: Launch Countdown Hero -->
+    <section class="page-hero" style="text-align: center;">
+      <div class="container">
+        <span class="eyebrow">Upcoming Orbital Deployment &bull; Q3 2027</span>
+        <h1 class="page-hero-title">Aurora-PNT 04</h1>
+        <p class="section-subtitle" style="margin: 0 auto;">
+          Our next-generation MEO navigation &amp; optical cross-link mission is in final integration. Register below for live launch window telemetry.
+        </p>
+
+        <div id="launch-countdown" class="countdown-grid">
+          <div class="countdown-box"><div id="cd-days" class="countdown-num">00</div><div class="countdown-label">Days</div></div>
+          <div class="countdown-box"><div id="cd-hours" class="countdown-num">00</div><div class="countdown-label">Hours</div></div>
+          <div class="countdown-box"><div id="cd-mins" class="countdown-num">00</div><div class="countdown-label">Minutes</div></div>
+          <div class="countdown-box"><div id="cd-secs" class="countdown-num">00</div><div class="countdown-label">Seconds</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Launch Alert Form -->
+    <section class="section">
+      <div class="container" style="max-width: 640px;">
+        <form id="launch-notify-form" class="contact-form" novalidate>
+          <span class="eyebrow" style="margin-bottom: 10px;">Telemetry Alert</span>
+          <h2 class="section-title" style="font-size: 1.8rem; margin-bottom: 14px;">Get Notified At T-Minus 24 Hours</h2>
+          <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+            <input id="launch-notify-email" type="email" placeholder="engineer@agency.org" required style="flex: 1 1 240px; padding: 12px 14px; border: 2px solid var(--ink-black); background: var(--bg-paper); color: var(--ink-black);" />
+            <button type="submit" class="btn btn-primary">Notify Me</button>
+          </div>
+          <div id="launch-notify-feedback" class="form-success-banner"></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Section 3: Integration Status -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="cards-grid-3">
+          <article class="ink-card"><div><span class="mission-badge completed">Complete</span><h3>Bus Assembly</h3><p>OX-500 MEO bus and solar arrays qualified.</p></div></article>
+          <article class="ink-card"><div><span class="mission-badge completed">Complete</span><h3>Atomic Clocks</h3><p>Dual Rubidium standards calibrated in TVAC.</p></div></article>
+          <article class="ink-card"><div><span class="mission-badge upcoming">In Progress</span><h3>Launch Fairing</h3><p>Rideshare dispenser fit-check scheduled.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Other Active Missions -->
+    <section class="section">
+      <div class="container" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px;">
+        <div>
+          <span class="eyebrow">Active Fleet</span>
+          <h2 class="section-title" style="margin-top: 8px;">Explore Operational Satellites</h2>
+        </div>
+        <a href="space-missions.html" class="btn btn-outline">View Mission Manifest &rarr;</a>
+      </div>
+    </section>
+
+    <!-- Section 5: Dark Strip -->
+    <section class="section section-dark">
+      <div class="container" style="text-align: center;">
+        <p style="font-family: var(--font-mono); font-size: 0.85rem; letter-spacing: 0.14em;">ORBITX LAUNCH OPERATIONS &bull; STATUS: NOMINAL</p>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="../src/js/navbar.js"></script>
+  <script src="../src/js/footer.js"></script>
+  <script src="../src/js/form-validation.js"></script>
+  <script src="../src/js/main.js"></script>
+</body>
+</html>

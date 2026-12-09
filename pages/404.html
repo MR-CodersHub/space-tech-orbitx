@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 Signal Lost — OrbitX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../src/css/style.css" />
+</head>
+<body>
+  <div id="site-navbar"></div>
+
+  <main>
+    <!-- Section 1: 404 Hero -->
+    <section class="hero-canvas" style="min-height: 540px;">
+      <div class="space-blob blob-top-right" aria-hidden="true"></div>
+      <div class="space-blob blob-bottom-left" aria-hidden="true"></div>
+      <div class="hero-content">
+        <div class="hero-eyebrow">Error 404 &bull; Telemetry Link Lost</div>
+        <h1 class="hero-title-3d">404<br />Off Orbit</h1>
+        <p class="hero-description">
+          The requested orbital coordinate could not be acquired by our ground stations. Return to primary flight control below.
+        </p>
+        <div class="hero-actions">
+          <a href="../index.html" class="btn btn-primary">Return Home</a>
+          <a href="services.html" class="btn btn-outline">Browse Services</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Quick Recovery Routes -->
+    <section class="section">
+      <div class="container">
+        <div class="cards-grid-3">
+          <article class="ink-card"><div><h3>Mission Manifest</h3><p>Inspect active and upcoming OrbitX launches.</p></div><div class="card-meta"><a href="space-missions.html" style="text-decoration:underline;">Open Missions &rarr;</a></div></article>
+          <article class="ink-card"><div><h3>Engineering Blog</h3><p>Read technical articles on optical mesh &amp; SAR.</p></div><div class="card-meta"><a href="blog.html" style="text-decoration:underline;">Open Blog &rarr;</a></div></article>
+          <article class="ink-card"><div><h3>Support Desk</h3><p>Report a broken coordinate or request assistance.</p></div><div class="card-meta"><a href="contact.html" style="text-decoration:underline;">Contact NOC &rarr;</a></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Status Strip -->
+    <section class="section section-dark">
+      <div class="container" style="text-align: center;">
+        <p style="font-family: var(--font-mono); font-size: 0.84rem; letter-spacing: 0.14em;">ORBITX TELEMETRY STATUS: ALL 14 GROUND STATIONS OPERATIONAL</p>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="../src/js/navbar.js"></script>
+  <script src="../src/js/footer.js"></script>
+  <script src="../src/js/form-validation.js"></script>
+  <script src="../src/js/main.js"></script>
+</body>
+</html>

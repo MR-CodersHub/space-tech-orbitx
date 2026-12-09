@@ -3,121 +3,136 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About OrbitX — Mission &amp; Technological Capabilities</title>
+  <title>About OrbitX — Team, Mission, History &amp; Testimonials</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="../src/css/style.css" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav-inner">
-      <a href="../index.html" class="brand-logo" aria-label="OrbitX Home">
-        <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <path d="M20 4C11.163 4 4 11.163 4 20s7.163 16 16 16c7.4 0 13.62-5.02 15.45-11.84" stroke="#0B0B0D" stroke-width="2.6" stroke-linecap="round"/>
-          <path d="M20 10c-5.523 0-10 4.477-10 10s4.477 10 10 10c4.4 0 8.13-2.84 9.47-6.78" stroke="#0B0B0D" stroke-width="2.4" stroke-linecap="round"/>
-          <circle cx="20" cy="20" r="3.6" fill="#0B0B0D"/>
-          <circle cx="33" cy="11" r="2.2" fill="#0B0B0D"/>
-        </svg>
-        <span>ORBITX</span>
-      </a>
-      <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-      <nav class="nav-links" aria-label="Primary Navigation">
-        <a href="../index.html">Home</a>
-        <a href="about.html" class="active">About</a>
-        <a href="satellite-solutions.html">Satellites</a>
-        <a href="space-missions.html">Missions</a>
-        <a href="ground-systems.html">Ground Systems</a>
-        <a href="applications.html">Applications</a>
-        <a href="research-innovation.html">R&amp;D</a>
-        <a href="contact.html">Contact</a>
-      </nav>
-    </div>
-  </header>
+  <div id="site-navbar"></div>
 
   <main>
+    <!-- Section 1: Hero -->
     <section class="page-hero">
       <div class="container page-hero-inner">
         <span class="eyebrow">About OrbitX</span>
-        <h1 class="page-hero-title">Mission &amp; Capabilities</h1>
+        <h1 class="page-hero-title">Mission &amp; Heritage</h1>
         <p class="section-subtitle">
-          Founded to make orbital infrastructure reliable, modular, and accessible, OrbitX unifies spacecraft manufacturing, autonomous flight software, and global ground telemetry.
+          A 240-engineer aerospace organization building modular satellites, optical relays, and global tracking infrastructure since 2019.
         </p>
       </div>
     </section>
 
+    <!-- Section 2: Story, Mission & Vision -->
     <section class="section">
       <div class="container">
         <div class="about-grid">
           <div class="about-copy reveal">
-            <span class="eyebrow">Our Mission</span>
-            <h2 class="section-title" style="margin: 12px 0 16px;">Connecting Earth &amp; Orbit Without Friction</h2>
+            <span class="eyebrow">01 / Our Story &amp; Vision</span>
+            <h2 class="section-title" style="margin: 12px 0 16px;">From Cleanroom To Cislunar</h2>
             <p>
-              OrbitX operates cleanroom assembly facilities and mission control centers designed for rapid constellation deployment. Our standardized OX-Bus series supports payloads from 50 kg microsatellites to 1,200 kg geostationary relays.
+              OrbitX was founded in 2019 by propulsion physicists and flight-software engineers who saw that bespoke satellite programs took too long and cost too much.
             </p>
             <p>
-              Every spacecraft undergoes full thermal-vacuum, vibration, and radiation-tolerance qualification prior to launch integration.
+              <strong>Mission:</strong> Deliver modular, flight-qualified orbital infrastructure on commercial timelines.<br />
+              <strong>Vision:</strong> A planetary nervous system where Earth observation, navigation, and optical communications operate as one seamless fabric.
             </p>
           </div>
           <div class="about-visual reveal">
             <div>
-              <span class="eyebrow" style="color: #b8b8c0;">Engineering Heritage</span>
-              <h3 class="section-title" style="font-size: 1.8rem; margin-top: 10px;">Vertically Integrated Stack</h3>
+              <span class="eyebrow" style="color: #b8b8c0;">Organization Scale</span>
+              <h3 class="section-title" style="font-size: 1.8rem; margin-top: 10px;">Engineering Footprint</h3>
             </div>
             <div class="about-stats">
-              <div class="stat-box"><div class="stat-value">48+</div><div class="stat-label">Flight Heritage Units</div></div>
-              <div class="stat-box"><div class="stat-value">12 mo</div><div class="stat-label">Bus-to-Pad Lead Time</div></div>
+              <div class="stat-box"><div class="stat-value">240+</div><div class="stat-label">Aerospace Engineers</div></div>
+              <div class="stat-box"><div class="stat-value">48+</div><div class="stat-label">Spacecraft Launched</div></div>
               <div class="stat-box"><div class="stat-value">14</div><div class="stat-label">Ground Stations</div></div>
-              <div class="stat-box"><div class="stat-value">ISO 9001</div><div class="stat-label">Aerospace Quality</div></div>
+              <div class="stat-box"><div class="stat-value">3</div><div class="stat-label">Assembly Hubs</div></div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- Section 3: History Timeline -->
     <section class="section section-alt">
       <div class="container">
-        <div class="section-header-stack" style="margin-bottom: 40px;">
-          <span class="eyebrow">Core Capabilities</span>
-          <h2 class="section-title">End-to-End Spacecraft Engineering</h2>
+        <div class="section-header-stack" style="margin-bottom: 36px;">
+          <span class="eyebrow">02 / History</span>
+          <h2 class="section-title">Key Milestones</h2>
+        </div>
+        <div class="cards-grid-4">
+          <article class="ink-card reveal">
+            <div><span class="mission-badge completed">2019</span><h3>Founding</h3><p>OrbitX established in Bengaluru with a 12-person propulsion and avionics core.</p></div>
+          </article>
+          <article class="ink-card reveal">
+            <div><span class="mission-badge completed">2022</span><h3>First LEO Launch</h3><p>OX-Bus 100 achieves 100% flight qualification on inaugural polar rideshare.</p></div>
+          </article>
+          <article class="ink-card reveal">
+            <div><span class="mission-badge completed">2025</span><h3>Optical &amp; GEO</h3><p>Helios-Link GEO and 100 Gbps optical cross-link terminals enter active service.</p></div>
+          </article>
+          <article class="ink-card reveal">
+            <div><span class="mission-badge upcoming">2027–28</span><h3>Cislunar Expansion</h3><p>Aurora-PNT 04 and Lunar-Relay Alpha expand OrbitX beyond Earth orbit.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Leadership Team -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header-stack" style="margin-bottom: 36px;">
+          <span class="eyebrow">03 / Leadership</span>
+          <h2 class="section-title">Mission Architects</h2>
         </div>
         <div class="cards-grid-3">
           <article class="ink-card reveal">
-            <div>
-              <h3>Spacecraft Bus Design</h3>
-              <p>Radiation-shielded avionics, redundant star trackers, reaction wheels, and deployable high-efficiency solar arrays.</p>
-            </div>
-            <div class="card-meta"><span>OX-100 / OX-500</span><span>Modular</span></div>
+            <div><h3>Dr. Aravind Nair</h3><p>Chief Executive &amp; Optical Systems Architect. 16 years leading deep-space laser telemetry programs.</p></div>
+            <div class="card-meta"><span>Bengaluru HQ</span><span>CEO</span></div>
           </article>
           <article class="ink-card reveal">
-            <div>
-              <h3>Environmental Testing</h3>
-              <p>In-house TVAC chambers, acoustic vibration tables, and electromagnetic compatibility verification.</p>
-            </div>
-            <div class="card-meta"><span>Flight Qual</span><span>100% Tested</span></div>
+            <div><h3>Maya Lindqvist</h3><p>VP of Earth Observation &amp; SAR Payloads. Former polar radar instrumentation lead.</p></div>
+            <div class="card-meta"><span>Munich Lab</span><span>VP EO</span></div>
           </article>
           <article class="ink-card reveal">
-            <div>
-              <h3>Autonomous Operations</h3>
-              <p>Onboard fault detection, automated conjunction avoidance, and encrypted command scheduling.</p>
-            </div>
-            <div class="card-meta"><span>24/7 NOC</span><span>99.98% Uptime</span></div>
+            <div><h3>Julian Vance</h3><p>VP of Space Missions &amp; Launch Integration. Oversaw 48+ orbital deployments.</p></div>
+            <div class="card-meta"><span>Houston Desk</span><span>VP Missions</span></div>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Partner Testimonials -->
+    <section class="section section-dark">
+      <div class="container">
+        <div class="section-header-stack" style="margin-bottom: 36px;">
+          <span class="eyebrow">04 / Testimonials</span>
+          <h2 class="section-title">Trusted By Global Operators</h2>
+        </div>
+        <div class="cards-grid-2">
+          <div class="ground-card reveal">
+            <p style="font-size: 1.04rem; color: #ffffff; margin-bottom: 14px;">
+              “OrbitX delivered our hyperspectral payload from CDR to orbit in eleven months with 99.98% downlink reliability.”
+            </p>
+            <div style="font-family: var(--font-mono); font-size: 0.75rem; color: #b4b4bc;">— DIRECTOR OF EARTH SCIENCE, NORDIC CLIMATE CONSORTIUM</div>
+          </div>
+          <div class="ground-card reveal">
+            <p style="font-size: 1.04rem; color: #ffffff; margin-bottom: 14px;">
+              “Their automated S/X/Ka ground station API cut our mission operations overhead in half during peak solar storms.”
+            </p>
+            <div style="font-family: var(--font-mono); font-size: 0.75rem; color: #b4b4bc;">— HEAD OF FLIGHT OPS, PACIFIC MARITIME TELEMETRY</div>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-bottom" style="padding-top: 0;">
-        <span>&copy; 2026 OrbitX Space Technology &amp; Satellite Solutions.</span>
-        <a href="contact.html" style="text-decoration: underline;">Partner With Us &rarr;</a>
-      </div>
-    </div>
-  </footer>
+  <div id="site-footer"></div>
+  <script src="../src/js/navbar.js"></script>
+  <script src="../src/js/footer.js"></script>
+  <script src="../src/js/form-validation.js"></script>
   <script src="../src/js/main.js"></script>
 </body>
 </html>
