@@ -112,4 +112,47 @@ document.addEventListener('DOMContentLoaded', () => {
     updateCountdown();
     setInterval(updateCountdown, 1000);
   }
+
+  // 6. Animated Stat Counters on Scroll
+  const statValues = document.querySelectorAll('.stat-value');
+  if (statValues.length > 0 && !prefersReducedMotion && 'IntersectionObserver' in window) {
+    const statObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          const el = entry.target;
+          const raw = el.textContent.trim();
+          const match = raw.match(/^(\d+(?:\.\d+)?)(.*)$/);
+          if (!match) {
+            statObserver.unobserve(el);
+            return;
+          }
+
+          const target = parseFloat(match[1]);
+          const suffix = match[2] || '';
+          const decimals = match[1].includes('.') ? match[1].split('.')[1].length : 0;
+          const duration = 900;
+          const start = performance.now();
+
+          function tick(now) {
+            const progress = Math.min(1, (now - start) / duration);
+            const eased = 1 - Math.pow(1 - progress, 3);
+            const current = (target * eased).toFixed(decimals);
+            el.textContent = `${current}${suffix}`;
+            if (progress < 1) {
+              requestAnimationFrame(tick);
+            } else {
+              el.textContent = raw;
+            }
+          }
+
+          requestAnimationFrame(tick);
+          statObserver.unobserve(el);
+        });
+      },
+      { threshold: 0.35 }
+    );
+
+    statValues.forEach((el) => statObserver.observe(el));
+  }
 });

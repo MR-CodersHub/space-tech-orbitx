@@ -45,11 +45,11 @@
             <div class="footer-col">
               <h4>Platform</h4>
               <ul>
-                <li><a href="${rootPrefix}index.html">Home (General)</a></li>
-                <li><a href="${pagesPrefix}home-2.html">Home 2 (Orbital Mesh)</a></li>
-                <li><a href="${pagesPrefix}about.html">About OrbitX</a></li>
-                <li><a href="${pagesPrefix}services.html">Services Directory</a></li>
-                <li><a href="${pagesPrefix}pricing.html">Pricing &amp; Plans</a></li>
+                <li><a href="${rootPrefix}index.html">Home</a></li>
+                <li><a href="${pagesPrefix}home-2.html">Home 2</a></li>
+                <li><a href="${pagesPrefix}about.html">About </a></li>
+                <li><a href="${pagesPrefix}services.html">Services </a></li>
+                <li><a href="${pagesPrefix}pricing.html">Pricing </a></li>
               </ul>
             </div>
 
@@ -60,7 +60,6 @@
                 <li><a href="${pagesPrefix}FAQ.html">Global FAQs</a></li>
                 <li><a href="${pagesPrefix}space-missions.html">Space Missions</a></li>
                 <li><a href="${pagesPrefix}ground-systems.html">Ground Systems</a></li>
-                <li><a href="${pagesPrefix}coming-soon.html">2027 Launch Portal</a></li>
               </ul>
             </div>
 
@@ -70,7 +69,6 @@
                 <li><a href="${pagesPrefix}contact.html">Contact &amp; Partnerships</a></li>
                 <li><a href="${pagesPrefix}Privacy-policy.html">Privacy Policy</a></li>
                 <li><a href="${pagesPrefix}Terms-of-service.html">Terms of Service</a></li>
-                <li><a href="${pagesPrefix}404.html">Telemetry 404</a></li>
                 <li><a href="mailto:missions@orbitx-space.io">missions@orbitx-space.io</a></li>
               </ul>
             </div>

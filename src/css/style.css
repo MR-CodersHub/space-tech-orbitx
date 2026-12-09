@@ -1454,3 +1454,145 @@ ul {
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
+
+/* ==========================================================================
+   Enhanced Animations & Micro-Transitions
+   ========================================================================== */
+
+/* Smooth Theme & Surface Transitions */
+body,
+.site-header,
+.ink-card,
+.ground-card,
+.faq-item,
+.countdown-box,
+.contact-form,
+.nav-pill-btn {
+  transition:
+    background-color 0.35s ease,
+    color 0.35s ease,
+    border-color 0.35s ease,
+    transform var(--transition),
+    box-shadow var(--transition);
+}
+
+/* Crisp Page Entrance */
+main {
+  animation: pageFadeIn 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes pageFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Staggered Hero Content Entrance */
+.hero-eyebrow {
+  animation: heroSlideUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.05s both;
+}
+
+.hero-title-3d {
+  animation: heroSlideUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.14s both;
+}
+
+.hero-description {
+  animation: heroSlideUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.24s both;
+}
+
+.hero-actions {
+  animation: heroSlideUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.34s both;
+}
+
+.hero-signature {
+  animation: heroSlideUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.44s both;
+}
+
+@keyframes heroSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Twinkling Stars Inside Deep-Space Blobs */
+.space-blob svg path,
+.space-blob svg circle {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: starTwinkle 3.8s ease-in-out infinite alternate;
+}
+
+.space-blob svg circle:nth-child(even),
+.space-blob svg path:nth-child(even) {
+  animation-delay: 1.4s;
+  animation-duration: 4.6s;
+}
+
+@keyframes starTwinkle {
+  0% {
+    opacity: 0.45;
+    transform: scale(0.85);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+}
+
+/* Dish Scan Subtle Sweep */
+.art-dish svg {
+  transform-origin: 64px 90px;
+  animation: dishScan 9s ease-in-out infinite alternate;
+}
+
+@keyframes dishScan {
+  0% {
+    transform: rotate(-4deg);
+  }
+  100% {
+    transform: rotate(5deg);
+  }
+}
+
+/* Telemetry Ticker Pause on Hover */
+.telemetry-bar:hover .telemetry-track {
+  animation-play-state: paused;
+}
+
+/* Button Active Tactile Press */
+.btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 var(--ink-black);
+}
+
+/* Card Icon Micro-Interaction */
+.card-icon {
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease;
+}
+
+.ink-card:hover .card-icon {
+  transform: scale(1.08) rotate(-4deg);
+}
+
+/* Ground Card Lift */
+.ground-card:hover {
+  transform: translateY(-4px);
+}
+
+/* Staggered Scroll Reveal Delays for Grid Siblings */
+.reveal:nth-child(2) { transition-delay: 0.07s; }
+.reveal:nth-child(3) { transition-delay: 0.14s; }
+.reveal:nth-child(4) { transition-delay: 0.21s; }
+.reveal:nth-child(5) { transition-delay: 0.28s; }
+.reveal:nth-child(6) { transition-delay: 0.35s; }

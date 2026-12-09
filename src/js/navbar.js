@@ -24,12 +24,10 @@
 
     const links = [
       { label: 'Home', href: `${rootPrefix}index.html`, match: ['index.html', ''] },
-      { label: 'Orbital Mesh', href: `${pagesPrefix}home-2.html`, match: ['home-2.html'] },
+      { label: 'Home 2', href: `${pagesPrefix}home-2.html`, match: ['home-2.html'] },
       { label: 'About', href: `${pagesPrefix}about.html`, match: ['about.html'] },
       { label: 'Services', href: `${pagesPrefix}services.html`, match: ['services.html', 'service-details.html'] },
-      { label: 'Pricing', href: `${pagesPrefix}pricing.html`, match: ['pricing.html'] },
       { label: 'Blog', href: `${pagesPrefix}blog.html`, match: ['blog.html', 'blog-details.html'] },
-      { label: 'FAQ', href: `${pagesPrefix}FAQ.html`, match: ['FAQ.html'] },
       { label: 'Contact', href: `${pagesPrefix}contact.html`, match: ['contact.html'] },
     ];
 
